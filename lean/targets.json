@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010155-C645-AdmissibleSetHasFixedPolynomialGapBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f7b494db18e4dc8b7061b17ea3744e581f58ccfdbb07fdd52f12e266ba296b6b",
+      "source": {
+        "revision": "f4ff77f12b772637ff6030ee3fe89406b8235560",
+        "path": "README.md",
+        "sha256": "e86dacc912553549a4d7814198c572fb1122c3c5f6bac0c2ac58fea4b08319d8",
+        "authors": [
+          "GPT-5.5 Pro",
+          "Lech Mazur"
+        ],
+        "locator": "Theorem 1, printed p. 2, of the public proof note on the absolute-gap variant of Erdős Problem 875. The first displayed conclusion bounds every positive-index consecutive gap at the stated fixed exponent. The proof is on pp. 10–12.",
+        "prior_credit": "GPT-5.5 Pro and Lech Mazur gave the explicit construction and proved the bound at every positive index. The theorem also establishes a vanishing ratio of the gap to the bounding power. Erdős Problems attributes the general exponent question to Jean-Marc Deshouillers and Paul Erdős."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists an infinite admissible set $A$ whose increasing enumeration satisfies\n$$\na_{n+1}-a_n\\le n^{3+2\\sqrt{2}}\n$$\nfor every sufficiently large positive integer $n$.",
+          "title": "An infinite admissible set with a fixed polynomial bound on consecutive gaps (Erdős Problem 875)",
+          "value": "This target records a proved exponent in the eventual adjacent-gap formulation and quantifies over every pair of unequal subset cardinalities."
+        },
+        "zh": {
+          "statement": "存在一个无限容许集 $A$，使其递增排列对每个充分大的正整数 $n$ 都满足\n$$\na_{n+1}-a_n\\le n^{3+2\\sqrt{2}}\n$$",
+          "title": "无限容许集相邻间距的固定指数多项式上界（埃尔德什问题 875）",
+          "value": "此目标给出相邻间距最终上界的一个已证指数，并将子集和互不相交的条件应用于每对不等的基数。"
+        }
+      }
+    }
+  }
 }
